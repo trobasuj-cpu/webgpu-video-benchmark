@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trobasuj-cpu.github.io/webgpu-video-benchmark/sitemap.xml
