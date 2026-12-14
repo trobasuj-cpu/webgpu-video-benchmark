@@ -13,7 +13,11 @@ A lightweight, zero-dependency diagnostic and micro-benchmark tool for testing b
 ## Related Production Tools
 
 - **[UpscaleX Video (Free Local WebGPU 4K Upscaler)](https://upscalex.video/)** — 100% client-side AI video super-resolution in your browser with zero watermarks and complete privacy.
-- **[How to Enable WebGPU in Chrome, Edge & Firefox](https://upscalex.video/enable-webgpu/)** — Quick flag guide (`chrome://flags/#enable-unsafe-webgpu`) for Windows, Linux, and macOS.
+- **[How to Enable WebGPU in Chrome, Edge & Firefox](https://upscalex.video/enable-webgpu/)** — Quick flag guide (`chrome://flags/#enable-unsafe-webgpu`) for Windows, Android, Brave, Linux Vulkan, and macOS.
+- **[Upscale Video to 4K Guide](https://upscalex.video/upscale-video-to-4k/)** — Browser WebGPU vs. FFmpeg pipeline specs for 2160p renders.
+- **[Upscale Video With Audio](https://upscalex.video/upscale-video-with-audio/)** — Preserve lossless audio tracks during AI video super-resolution.
+- **[Kling & Veo AI Video Upscaler](https://upscalex.video/kling-veo-video-upscaler/)** — Temporal artifact cleanup and 4K upscaling for Kling, Veo, and Sora clips.
+- **[Compare WebGPU vs. Cloud RTX vs. Desktop Apps](https://upscalex.video/compare/)** — Side-by-side latency, privacy, and bitrate benchmarks.
 - **[Upscale AI-Generated Video (Sora / Kling / Runway) to 4K](https://upscalex.video/ai-generated-video-upscaler/)** — Remove compression blocks and sharpen 720p AI clips to 2160p.
 - **[Fast Cloud RTX Video Upscaler](https://fast.upscalex.video/)** — Serverless NVIDIA RTX Real-ESRGAN pipeline (Sharpen, Restore, Anime 6B) for laptops, mobile devices, and bulk video queues.
 
