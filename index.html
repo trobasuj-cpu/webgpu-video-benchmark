@@ -268,20 +268,32 @@ fn main(@builtin(global_invocation_id) gid : vec3&lt;u32&gt;) {
   dst[idx] = clamp(c, 0.0, 1.0);
 }</code></pre>
 
-    <section class="panel" aria-label="Production UpscaleX Tools and Guides">
-      <strong style="font-size:17px;display:block;margin-bottom:10px;">Production WebGPU &amp; Cloud Video Upscaling Guides</strong>
+    <section class="panel" aria-label="Measured 400% Cloud RTX Proof and Free Browser Tools">
+      <strong style="font-size:17px;display:block;margin-bottom:8px;">Measured 400% Cloud RTX Proof (Real-ESRGAN FP16, 2026-12-28)</strong>
+      <p style="font-size:13px;color:#94a3b8;margin:0 0 12px;">Reproducible timings &amp; Laplacian/Sobel edge metrics: <a href="https://www.kaggle.com/code/beatsprom/720p-to-4k-video-upscaling-benchmark-webgpu-vs-rtx">Kaggle Public Benchmark (Apache 2.0)</a> · Cloud RTX pay-as-you-go from $5 ($0.05/m 1080p, $0.08/m 2K, $0.12/m 4K; Creator Pack $25→$30; balance never expires).</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-bottom:14px;">
+        <a href="https://upscalex.video/kling-veo-video-upscaler/" style="display:block;text-decoration:none;color:inherit;">
+          <img src="https://upscalex.video/assets/benchmarks/01-kling-720p/comparison-400-card.webp" alt="400% detail comparison of Kling AI 720p H.264 video frame vs UpscaleX Cloud RTX 4K Real-ESRGAN upscale" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid #334155;">
+          <div style="font-size:12px;color:#94a3b8;margin-top:4px;">01 · Kling 720p (CRF 26) — 0.67s/f · Sobel 1.85×</div>
+        </a>
+        <a href="https://upscalex.video/restore-old-video/" style="display:block;text-decoration:none;color:inherit;">
+          <img src="https://upscalex.video/assets/benchmarks/02-vhs-480p/comparison-400-card.webp" alt="400% detail comparison of degraded 480p VHS coastal cafe sign vs UpscaleX Cloud RTX 4K restoration" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid #334155;">
+          <div style="font-size:12px;color:#94a3b8;margin-top:4px;">02 · Old VHS 480p (CRF 28) — 0.39s/f · Sobel 2.03×</div>
+        </a>
+      </div>
+      <strong style="font-size:15px;display:block;margin-bottom:8px;">Free Zero-Upload Browser Utilities &amp; 2026 Comparisons</strong>
       <ul style="margin:0;padding-left:20px;color:#cbd5e1;line-height:1.7;">
-        <li><a href="https://upscalex.video/enable-webgpu/">Enable WebGPU Flags Guide (<code>chrome://flags/#enable-unsafe-webgpu</code>)</a> — 1-click fixes for Windows, Android, Brave, Linux Vulkan &amp; Firefox.</li>
-        <li><a href="https://upscalex.video/upscale-video-to-4k/">Upscale 720p / 1080p Video to 4K</a> — Hardware-accelerated H.264/HEVC encoding in your browser or cloud RTX GPUs.</li>
-        <li><a href="https://upscalex.video/anime-video-upscaler/">Anime4K WebGPU 4K Video Upscaler</a> — Sharp line-art neural super-resolution for 2D animation, AMVs &amp; VTuber clips.</li>
-        <li><a href="https://upscalex.video/kling-veo-video-upscaler/">Kling &amp; Veo AI Video Upscaler</a> — Sharpen synthetic textures and eliminate temporal blockiness on 720p AI generations.</li>
-        <li><a href="https://upscalex.video/compare/">Topaz Video AI vs. WebGPU &amp; Cloud RTX (2026 Comparison)</a> — Benchmarks, $0 local privacy vs. pay-as-you-go cloud pricing.</li>
+        <li><a href="https://upscalex.video/compare-videos-online/">Compare Two Videos Side by Side Online</a> — Zero-upload split curtain, frame stepping, 4× zoom &amp; PNG snapshot export.</li>
+        <li><a href="https://upscalex.video/video-bitrate-checker/">Video Bitrate, Codec &amp; FPS Checker</a> — Slice-based MP4/MOV/WebM/MKV binary inspector &amp; BPP health grade.</li>
+        <li><a href="https://upscalex.video/compare/upscalex-vs-topaz-video-ai/">UpscaleX vs Topaz Video AI ($5 vs $299/yr)</a> · <a href="https://upscalex.video/compare/upscalex-vs-tensorpix/">vs TensorPix</a> · <a href="https://upscalex.video/compare/upscalex-vs-hitpaw-capcut/">vs HitPaw &amp; CapCut</a>.</li>
+        <li><a href="https://upscalex.video/kling-veo-video-upscaler/">Kling / Veo / Sora 4K</a> · <a href="https://upscalex.video/whatsapp-telegram-blurry-video-fix/">Fix Blurry WhatsApp / Telegram Video</a> · <a href="https://upscalex.video/restore-old-video/">Restore Old VHS 480p</a> · <a href="https://upscalex.video/anime-video-upscaler/">Anime 4K</a>.</li>
+        <li><a href="https://upscalex.video/enable-webgpu/">Enable WebGPU Flags Guide</a> · <a href="https://upscalex.video/upscale-video-to-4k/">Upscale Video to 4K</a> · <a href="https://upscalex.video/technical/architecture/">Architecture Docs</a>.</li>
       </ul>
     </section>
 
     <div class="cta-row">
       <a class="btn" href="https://upscalex.video/">Upscale Video Locally (Free WebGPU)</a>
-      <a class="btn btn-secondary" href="https://fast.upscalex.video/">Run on Cloud NVIDIA RTX GPU</a>
+      <a class="btn btn-secondary" href="https://fast.upscalex.video/upscale/?utm_source=github&utm_medium=benchmark_pages">Run on Cloud NVIDIA RTX GPU</a>
       <a class="btn btn-secondary" href="https://github.com/trobasuj-cpu/webgpu-video-benchmark">View Source on GitHub</a>
     </div>
 
